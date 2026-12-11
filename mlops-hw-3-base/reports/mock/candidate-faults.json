@@ -1,0 +1,163 @@
+[
+  {
+    "id": "45f0eecb7196445d900377306c6cd6eb",
+    "config": "candidate",
+    "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+    "state": "cancelled",
+    "mock": true,
+    "spans": [
+      {
+        "name": "history",
+        "seconds": 0.0024191630000132136
+      },
+      {
+        "name": "memory",
+        "seconds": 0.0003282439997747133,
+        "items": []
+      },
+      {
+        "name": "get_account",
+        "args": {},
+        "attempt": 1,
+        "result": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "storage_limit_gib": 500,
+          "storage_used_gib": 480,
+          "tenant_id": "aurora"
+        },
+        "seconds": 0.004746084000089468
+      },
+      {
+        "name": "llm",
+        "attempt": 1,
+        "model": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "prompt": "1",
+        "usage": null,
+        "usd": null,
+        "first": 1.1808000181190437e-05,
+        "error": "BrokenPipeError",
+        "seconds": 0.25015647000009267
+      },
+      {
+        "name": "llm",
+        "attempt": 2,
+        "model": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "prompt": "1",
+        "usage": null,
+        "usd": null,
+        "first": 7.745399989289581e-05,
+        "error": "BrokenPipeError",
+        "seconds": 9.318099955635262e-05
+      }
+    ],
+    "ttft": null,
+    "filter": [
+      "aurora",
+      "user",
+      "current"
+    ],
+    "answer": "",
+    "input": "28ac4b4bcf9eb8cfc032f82e885158e21f4308d8c89cc03244f1e93aec292ffa",
+    "context": {
+      "question": "Какой тариф у нас?",
+      "api": {
+        "get_account": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "storage_limit_gib": 500,
+          "storage_used_gib": 480,
+          "tenant_id": "aurora"
+        }
+      },
+      "docs": [],
+      "memory": [],
+      "history": []
+    },
+    "seconds": 0.25924289499971565
+  },
+  {
+    "id": "c4401d8d9ab84ec2a40f9bf848e84df9",
+    "config": "candidate",
+    "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+    "state": "done",
+    "mock": true,
+    "spans": [
+      {
+        "name": "history",
+        "seconds": 0.002048503999958484
+      },
+      {
+        "name": "memory",
+        "seconds": 0.0005817969999952766,
+        "items": []
+      },
+      {
+        "name": "get_account",
+        "args": {},
+        "attempt": 1,
+        "result": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "storage_limit_gib": 500,
+          "storage_used_gib": 480,
+          "tenant_id": "aurora"
+        },
+        "seconds": 0.0033319130002382735
+      },
+      {
+        "name": "llm",
+        "attempt": 1,
+        "model": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "prompt": "1",
+        "usage": null,
+        "usd": null,
+        "first": null,
+        "error": 429,
+        "seconds": 0.25030095300007815
+      },
+      {
+        "name": "llm",
+        "attempt": 2,
+        "model": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "prompt": "1",
+        "usage": null,
+        "usd": null,
+        "first": 6.825099990237504e-05,
+        "seconds": 7.93979997979477e-05
+      }
+    ],
+    "ttft": 0.2564357659998677,
+    "filter": [
+      "aurora",
+      "user",
+      "current"
+    ],
+    "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+    "input": "28ac4b4bcf9eb8cfc032f82e885158e21f4308d8c89cc03244f1e93aec292ffa",
+    "context": {
+      "question": "Какой тариф у нас?",
+      "api": {
+        "get_account": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "storage_limit_gib": 500,
+          "storage_used_gib": 480,
+          "tenant_id": "aurora"
+        }
+      },
+      "docs": [],
+      "memory": [],
+      "history": []
+    },
+    "seconds": 0.2568681999996443
+  }
+]

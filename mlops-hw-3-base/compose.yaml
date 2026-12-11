@@ -1,0 +1,45 @@
+name: nimbus-hw3
+services:
+  db:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASS}
+    volumes:
+      - pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  domain:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://postgres:${DB_PASS}@db/postgres
+      INTERNAL: ${INTERNAL}
+    command: python server.py domain
+    depends_on:
+      db:
+        condition: service_healthy
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://postgres:${DB_PASS}@db/postgres
+      DOMAIN: http://domain:8090
+      CONFIG: ${CONFIG:-baseline}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      MOCK: ${MOCK:-0}
+    volumes:
+      - ./reports:/app/reports
+    command: sh -c "python core.py && exec python server.py app"
+    ports:
+      - "127.0.0.1:8080:8080"
+    depends_on:
+      - domain
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8080/health')"]
+      interval: 3s
+      timeout: 6s
+      retries: 30
+volumes:
+  pg:

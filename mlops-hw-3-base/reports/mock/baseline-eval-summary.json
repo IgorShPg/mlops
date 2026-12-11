@@ -1,0 +1,33 @@
+{
+  "n": 74,
+  "seconds": [
+    0.006836186999862548,
+    0.01512055800003509
+  ],
+  "ttft": [
+    0.006639784000071813,
+    0.014792008000313217
+  ],
+  "model_first": [
+    8.97900008567376e-06,
+    3.214600019418867e-05
+  ],
+  "states": {
+    "done": 0.918918918918919,
+    "denied": 0.08108108108108109,
+    "error": 0.0,
+    "cancelled": 0.0
+  },
+  "retries": 0.02702702702702703,
+  "limits": 0.0,
+  "calls_per_request": 0.4594594594594595,
+  "tokens_per_request": null,
+  "usd_per_request": null,
+  "hits": 14,
+  "questions": 16,
+  "contracts": 48,
+  "attempts": 48,
+  "missing": [
+    "eval-10"
+  ]
+}

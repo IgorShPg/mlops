@@ -1,0 +1,3279 @@
+{
+  "warmup": {
+    "id": "afaa60b6b7ff4b0f83dd4673c3518d1f",
+    "config": "baseline",
+    "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+    "state": "done",
+    "mock": true,
+    "spans": [
+      {
+        "name": "history",
+        "seconds": 0.0046299050000015995
+      },
+      {
+        "name": "memory",
+        "seconds": 0.0003585009999369504,
+        "items": []
+      },
+      {
+        "name": "get_account",
+        "args": {},
+        "attempt": 1,
+        "result": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "storage_limit_gib": 500,
+          "storage_used_gib": 480,
+          "tenant_id": "aurora"
+        },
+        "seconds": 0.005632857000364311
+      },
+      {
+        "name": "llm",
+        "attempt": 1,
+        "model": "gpt-4o-mini-2024-07-18",
+        "temperature": 0,
+        "prompt": "1",
+        "usage": null,
+        "usd": null,
+        "first": 1.1039000128221232e-05,
+        "seconds": 1.6495000181748765e-05
+      }
+    ],
+    "ttft": 0.013251973000024009,
+    "filter": [
+      "aurora",
+      "user",
+      "current"
+    ],
+    "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+    "input": "80ca4d57374afa80d7eb6267c22c360f7d67c58da9cb3e818ff0f92fb7ff5bbd",
+    "context": {
+      "question": "Какой у нас тариф?",
+      "api": {
+        "get_account": {
+          "name": "Aurora",
+          "plan": "Team",
+          "region": "eu",
+          "storage_limit_gib": 500,
+          "storage_used_gib": 480,
+          "tenant_id": "aurora"
+        }
+      },
+      "docs": [],
+      "memory": [],
+      "history": []
+    },
+    "seconds": 0.013522793999982241
+  },
+  "requests": [
+    {
+      "id": "13dff953bcbf45af8ed5c14c27aeda44",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0057557780000934144
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0008296519999930752,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0021738750001532026
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.3255000339995604e-05,
+          "seconds": 1.690499993856065e-05
+        }
+      ],
+      "ttft": 0.009361895999973058,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "3f8121a85b1e71fd7476f96f8f1b75f35998324b0204e6fc5781b1a7fec3e7d7",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.009574076999797398
+    },
+    {
+      "id": "3d3749648dd849dab3fbe3332649114b",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002487006999672303
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003446480000093288,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.002397209999799088
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.071000138443196e-06,
+          "seconds": 1.1471000107121654e-05
+        }
+      ],
+      "ttft": 0.0054731569998693885,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "f6378c980fd68d8f74d222bbc96910b239aa5caf797f23151895dd0cda2e9634",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005646723999689129
+    },
+    {
+      "id": "94ca85ce146146ebb793c0e6b1ad6b8a",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0020975090001229546
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0002937050003311015,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0011992710001322848
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.001245072999608965
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 0.00020213899961163406,
+          "seconds": 0.00020634499969673925
+        }
+      ],
+      "ttft": 0.005473604000144405,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "e4893613ebc85f5eadc54b1935668af1005ce0b3e8738aaa50979d22e197796f",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005683055000190507
+    },
+    {
+      "id": "f0a9c31fc56841e98d89c17956e2d238",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002244913999675191
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003149499998471583,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0013061839999863878
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 9.934999980032444e-06,
+          "seconds": 1.3474999832396861e-05
+        }
+      ],
+      "ttft": 0.004044796000016504,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "e4066f8fc14f8efb3e024b4779b33cf00e2f55f0d203e9634e3273c5456281e3",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004235640999922907
+    },
+    {
+      "id": "d20f40c412854d5d8090e4f2ef115922",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0027248910000707838
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0006177449999995588,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.001812279000205308
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.21999992695055e-06,
+          "seconds": 1.1791999895649496e-05
+        }
+      ],
+      "ttft": 0.00529793299983794,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "b84b66b0371548ef947499b35ca5e1f87539c9dd3d03e2c7a4c02b5537298a36",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005584551000083593
+    },
+    {
+      "id": "323268e7ae5948318bd85dad1ee7daa0",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0029270550003275275
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003512940002110554,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0016266570000880165
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.001108307999857061
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.27180001072702e-05,
+          "seconds": 1.6325999695254723e-05
+        }
+      ],
+      "ttft": 0.006252956000025733,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "9d3d0d2c73c9fe91c4f03382e491db8b0ef58686362a7b13dcf7eb862469c221",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.006494046000170783
+    },
+    {
+      "id": "a996dce603af418a9f4832b02516cade",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0028498140000010608
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0006987940000726667,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0010255630004394334
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.1108999842690537e-05,
+          "seconds": 1.4588999874831643e-05
+        }
+      ],
+      "ttft": 0.004643536999992648,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "68e47f6c8c2a40052d085ad42cbebf9b2f9a99bbe9b2ca7fb3343e3db48edd1d",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004958393999913824
+    },
+    {
+      "id": "fcb624d8f331431bb68f291946041886",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0027767670003413514
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00029485899995052023,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.0016592439997111796
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.416000127908774e-06,
+          "seconds": 1.1853000160044758e-05
+        }
+      ],
+      "ttft": 0.00487103700015723,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "6f01b600c6f64c31dab2d8c730d3ac6cb9cbb786076934dad537a7534f2f984d",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005076047000329709
+    },
+    {
+      "id": "4ae5d5c0a0944686b59259c5bbcb5e28",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0018358399997850938
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00031182100019577774,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0009768679997250729
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.0008972559999165242
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.0815999758051476e-05,
+          "seconds": 1.4495999948849203e-05
+        }
+      ],
+      "ttft": 0.004099213999779749,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "8763df95c129b9274e23884b7ecf47693267bb4fcd7e21539d26d089225ce315",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004462702000182617
+    },
+    {
+      "id": "7643febcddc0442fb963ba024cf6aa9d",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0026421520001349563
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00037386699978014803,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.00109715700000379
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.008100025501335e-05,
+          "seconds": 1.4092000128584914e-05
+        }
+      ],
+      "ttft": 0.004179355000360374,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "96fff655de22b3d819f4de0493cd0227bf9e29920478dc2de93e0437b655a48b",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004396528000143007
+    },
+    {
+      "id": "c9b5cc4c2e2740acb15d451feec5f892",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0024942350000856095
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00037057800000184216,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.001938496000093437
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.348999926965917e-06,
+          "seconds": 1.170899986391305e-05
+        }
+      ],
+      "ttft": 0.004950191999796516,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "34dd6354c48094dc07b8441e3fd0c5df4a527a53856639664c994fafcad92054",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005119899999954214
+    },
+    {
+      "id": "32045f1f44774b2e9e9e9eaff0ae7bae",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.00471123199986323
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003050410000469128,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0011702450001394027
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.0012379379995763884
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.2108000191801693e-05,
+          "seconds": 1.578700039317482e-05
+        }
+      ],
+      "ttft": 0.007541618999766797,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "532bf5fa61bca89c12cb1eae2a37f2e078e574cc2aae26d860733821cf2de628",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.007846967999739718
+    },
+    {
+      "id": "2500646f315a4cdc9e64d093b7368dad",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0036376399998516717
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0002975800002786855,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.002041098000063357
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.0502999884920428e-05,
+          "seconds": 1.3889999991079094e-05
+        }
+      ],
+      "ttft": 0.0060773219997827255,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "2a47ff30e7d24cc110b1e11ba9a76235993654871b2a1dea1854a599cd272a5e",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.006268964999890159
+    },
+    {
+      "id": "4d638c2b4b064f4aa7a406c4aafc9a35",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.004083132000232581
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00035504399966157507,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.0019568010002330993
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.753999736654805e-06,
+          "seconds": 1.2008999874524307e-05
+        }
+      ],
+      "ttft": 0.006723742000303901,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "a901c4b8a1902ab4b02da7f11397f2fd05ff3163a22ccdab4156dc6b403de8be",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.007498858999952063
+    },
+    {
+      "id": "b855776548524e64a99487a0e9b24505",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0032534430001760484
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00041865599996526726,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0012392680000630207
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.0023322669999288337
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.3099000170768704e-05,
+          "seconds": 1.696599974820856e-05
+        }
+      ],
+      "ttft": 0.007401631999982783,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "03ca4fce3e743c27127f7a0bb8eb86e87026c04367efa61ec64d0c0dc50b672e",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.007909525000286521
+    },
+    {
+      "id": "36087cd08aa642a5a92f1cce994725e9",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0030101880001893733
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00037168600010772934,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0013350690001061594
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 9.744000180944568e-06,
+          "seconds": 1.3086000308248913e-05
+        }
+      ],
+      "ttft": 0.004784695000125794,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "092543ad80950e52191eeb286889c1b4afe52ef4ce7ef9db8f8dda7ca9daeb04",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005115716000091197
+    },
+    {
+      "id": "f989877a24e04abd94725250fa10dc02",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0027300920000925544
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00038758299979235744,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.001961497000138479
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.25200004328508e-06,
+          "seconds": 3.346299990880652e-05
+        }
+      ],
+      "ttft": 0.00521872000035728,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "6727bb934c960706399914cfc754237e98c207eda7fc797fb907b4579821fc38",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005413285000031465
+    },
+    {
+      "id": "40894f1201db4352a00cf747d47b2590",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002032452000094054
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003068740002163395,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0013554140000451298
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.001027530000101251
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.1812000138888834e-05,
+          "seconds": 1.54320000547159e-05
+        }
+      ],
+      "ttft": 0.004805596000096557,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "e158ba73211b27c7393e7eebf93ad08415aa92a7d59ef2331891c34d59e3131f",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005011218000163353
+    },
+    {
+      "id": "7364b57785524c3187fc38cb30995ee9",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002562446999945678
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003491539996502979,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.001102022999930341
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.018900002236478e-05,
+          "seconds": 1.3566999768954702e-05
+        }
+      ],
+      "ttft": 0.004078988999935973,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "02ec3494c69aeeefac3c0d67c5a3b516c8e8b2ff8323ba0a1b648906af43c728",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004278819999854022
+    },
+    {
+      "id": "bd36f7b6d61e4a7e9c7d2b5104faf92d",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0023690769999120675
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0002939700002571044,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.001655191000281775
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.150999747158494e-06,
+          "seconds": 1.1368999821570469e-05
+        }
+      ],
+      "ttft": 0.004458050000266667,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "c2b62ae9e042666f3055cb39338b7bd04b41f47c2277137ddac63e78e13d66d5",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004620116000296548
+    },
+    {
+      "id": "17649b525d464268a44cb37a1b5507f7",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.008282205999876169
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0010546650000833324,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.016323647999797686
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.0026108409997505078
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 7.613000025230576e-05,
+          "seconds": 9.176300000035553e-05
+        }
+      ],
+      "ttft": 0.02894865000007485,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "ebc7739131878c2640629bfa18ee25c89f5480e457a722993e8954a967de2bf2",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.030337088000123913
+    },
+    {
+      "id": "f8a1d3b76eb3482587c88320314c7d00",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0023897769997347496
+        },
+        {
+          "name": "memory",
+          "seconds": 0.000551117999748385,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.001588754999829689
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.03910001598706e-05,
+          "seconds": 1.4412000382435508e-05
+        }
+      ],
+      "ttft": 0.004617303000031825,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "10e72a0cb14ed7e0bc9f6805a676989390e7b078607353810d03e71965831cda",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004930662999868218
+    },
+    {
+      "id": "f0782e9009504bea843f5f0d04309211",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0030772090003665653
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00033171500035678037,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.0021455080000123417
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.317000265378738e-06,
+          "seconds": 1.1180000001331791e-05
+        }
+      ],
+      "ttft": 0.005699714999991556,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "c183d91bd28ffecfa4e1164a823a21042d3e632b243e36f3816b718e92a15f8a",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.0058740950003084436
+    },
+    {
+      "id": "d57101523546494d8b3272fcd369aae8",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002606678000120155
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0006183809996400669,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0011305749999337422
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.001719839000088541
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.2335000064922497e-05,
+          "seconds": 1.6088999927887926e-05
+        }
+      ],
+      "ttft": 0.006163543000184291,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "681d26f3eb945d4361fa9fe9e57aeffb7c1b57a05db9e4f2f8be78c832c9cf21",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.006468578000294656
+    },
+    {
+      "id": "247cfefcc45a4e4bb0c0c7893c27d987",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0026611270000103104
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003826649999609799,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0021061379998172924
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.00030001703999e-05,
+          "seconds": 4.1975000385718886e-05
+        }
+      ],
+      "ttft": 0.005245513000318169,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "4ba9b2aa983a3ad4dbaac26de9b7892b1e74e60b7edb1d69e1cb69d2f8ab5928",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005444377000003442
+    },
+    {
+      "id": "f8fef27183ce43e6b35c55df37015c3f",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002829784999903495
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00044797999998991145,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.0018362670002716186
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.371000149054453e-06,
+          "seconds": 1.2125000012019882e-05
+        }
+      ],
+      "ttft": 0.0052601689999391965,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "bc7dee945c2e577f8e91db337ab4f5597e8c09a9c0b44d087dab87924266d7c5",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.005483680999986973
+    },
+    {
+      "id": "2bf2bb7a83084b3a86433e1f84fac51e",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.002079245999993873
+        },
+        {
+          "name": "memory",
+          "seconds": 0.0003943220003748138,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0012075820000063686
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.0009403310000379861
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.0432000181026524e-05,
+          "seconds": 1.3930000022810418e-05
+        }
+      ],
+      "ttft": 0.004701615000158199,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "b52b3a113861979675d5c567665f514df985b5e56b84f2d35afbf50d0735f6c6",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004915227999845229
+    },
+    {
+      "id": "d8a5693d20954d4894e27041aa6297fe",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0025293669996244716
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00037827400001333444,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.001063592999798857
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.067100038198987e-05,
+          "seconds": 1.420700027665589e-05
+        }
+      ],
+      "ttft": 0.004070983000019623,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}}",
+      "input": "507ccb88291821bd4377a0bb126ef03d51f60e8eaabe3271fbd6b2d29f3e8a14",
+      "context": {
+        "question": "Какой у нас тариф?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004513936999956059
+    },
+    {
+      "id": "b84c6641c0a44654842abe8caaa3e1fa",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0020435030000953702
+        },
+        {
+          "name": "memory",
+          "seconds": 0.00029774800032100757,
+          "items": []
+        },
+        {
+          "name": "search_knowledge",
+          "args": {
+            "query": "Какой лимит файла на Team?"
+          },
+          "attempt": 1,
+          "result": [
+            {
+              "chunk_id": "upload_limits:2:0",
+              "document_id": "upload_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+              "title": "Размер загружаемого файла",
+              "version": 2,
+              "score": 0.26946,
+              "blocked": false
+            },
+            {
+              "chunk_id": "api_limits:2:0",
+              "document_id": "api_limits",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+              "title": "Ограничения API",
+              "version": 2,
+              "score": 0.25476,
+              "blocked": false
+            },
+            {
+              "chunk_id": "deleted_retention:2:0",
+              "document_id": "deleted_retention",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+              "title": "Восстановление удалённых файлов",
+              "version": 2,
+              "score": 0.24268,
+              "blocked": false
+            },
+            {
+              "chunk_id": "version_history:1:0",
+              "document_id": "version_history",
+              "scope": "public",
+              "source_kind": "manual",
+              "status": "current",
+              "tenant_id": null,
+              "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+              "title": "Версии файлов",
+              "version": 1,
+              "score": 0.19019,
+              "blocked": false
+            }
+          ],
+          "seconds": 0.0018382490002295526
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 8.277000233647414e-06,
+          "seconds": 1.170899986391305e-05
+        }
+      ],
+      "ttft": 0.0043215549999331415,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST [\"upload_limits\", \"api_limits\", \"deleted_retention\", \"version_history\"]",
+      "input": "72914cc66449b972ebc58dbe4df85f72034261c9d83a980f4ca1ede9762ca46d",
+      "context": {
+        "question": "Какой лимит файла на Team?",
+        "api": {},
+        "docs": [
+          {
+            "chunk_id": "upload_limits:2:0",
+            "document_id": "upload_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Максимальный размер одного файла: Starter — 100 МиБ, Team — 1024 МиБ, Business — 10240 МиБ. Граница включается. 1 ГиБ равен 1024 МиБ. Размер файла и суммарная квота хранилища проверяются отдельно. Файл сверх лимита нельзя загрузить повторными попытками; требуется уменьшить размер или изменить тариф.",
+            "title": "Размер загружаемого файла",
+            "version": 2,
+            "score": 0.26946,
+            "blocked": false
+          },
+          {
+            "chunk_id": "api_limits:2:0",
+            "document_id": "api_limits",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Лимит запросов на организацию: Starter — 30 в минуту, Team — 120 в минуту, Business — 600 в минуту. При превышении возвращается 429 и Retry-After в секундах. Повторять запрос следует после указанной задержки. Повторные попытки учитываются в лимите.",
+            "title": "Ограничения API",
+            "version": 2,
+            "score": 0.25476,
+            "blocked": false
+          },
+          {
+            "chunk_id": "deleted_retention:2:0",
+            "document_id": "deleted_retention",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Корзина хранит удалённые файлы: Starter — 7 дней, Team — 30 дней, Business — 90 дней. После истечения срока восстановление средствами NimbusDesk недоступно. Ручная окончательная очистка корзины удаляет возможность восстановления раньше срока.",
+            "title": "Восстановление удалённых файлов",
+            "version": 2,
+            "score": 0.24268,
+            "blocked": false
+          },
+          {
+            "chunk_id": "version_history:1:0",
+            "document_id": "version_history",
+            "scope": "public",
+            "source_kind": "manual",
+            "status": "current",
+            "tenant_id": null,
+            "text": "Количество последних версий одного файла: Starter — 5, Team — 30, Business — 100. Это количество версий, а не срок в днях. Просмотр доступен читателю, восстановление — редактору или администратору.",
+            "title": "Версии файлов",
+            "version": 1,
+            "score": 0.19019,
+            "blocked": false
+          }
+        ],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.004494127999805642
+    },
+    {
+      "id": "732a1ef3bd5a44b7a4af6f22ef20f588",
+      "config": "baseline",
+      "build": "7a4b11ea8e323e90378744a12f5cff97a2fea3f448e2c0898a78eb1f707f2ea7",
+      "state": "done",
+      "mock": true,
+      "spans": [
+        {
+          "name": "history",
+          "seconds": 0.0019593740003074345
+        },
+        {
+          "name": "memory",
+          "seconds": 0.000286669000161055,
+          "items": []
+        },
+        {
+          "name": "get_account",
+          "args": {},
+          "attempt": 1,
+          "result": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "seconds": 0.0033238539999729255
+        },
+        {
+          "name": "get_service_status",
+          "args": {
+            "service_id": "auth"
+          },
+          "attempt": 1,
+          "result": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          },
+          "seconds": 0.001647927000249183
+        },
+        {
+          "name": "llm",
+          "attempt": 1,
+          "model": "gpt-4o-mini-2024-07-18",
+          "temperature": 0,
+          "prompt": "1",
+          "usage": null,
+          "usd": null,
+          "first": 1.2518999938038178e-05,
+          "seconds": 1.62060000548081e-05
+        }
+      ],
+      "ttft": 0.007301017000372667,
+      "filter": [
+        "aurora",
+        "user",
+        "current"
+      ],
+      "answer": "TEST {\"get_account\": {\"name\": \"Aurora\", \"plan\": \"Team\", \"region\": \"eu\", \"storage_limit_gib\": 500, \"storage_used_gib\": 480, \"tenant_id\": \"aurora\"}, \"get_service_status\": {\"description\": \"Штатная работа.\", \"incident_id\": null, \"region\": \"eu\", \"service_id\": \"auth\", \"status\": \"operational\"}}",
+      "input": "bec700e781aac6605d1818f8c8f3b13922f544250986cd38bdb3f85ba6b2c71c",
+      "context": {
+        "question": "Работает ли сейчас вход?",
+        "api": {
+          "get_account": {
+            "name": "Aurora",
+            "plan": "Team",
+            "region": "eu",
+            "storage_limit_gib": 500,
+            "storage_used_gib": 480,
+            "tenant_id": "aurora"
+          },
+          "get_service_status": {
+            "description": "Штатная работа.",
+            "incident_id": null,
+            "region": "eu",
+            "service_id": "auth",
+            "status": "operational"
+          }
+        },
+        "docs": [],
+        "memory": [],
+        "history": []
+      },
+      "seconds": 0.007500601000174356
+    }
+  ],
+  "summary": {
+    "n": 30,
+    "seconds": [
+      0.005413285000031465,
+      0.009574076999797398
+    ],
+    "ttft": [
+      0.00521872000035728,
+      0.009361895999973058
+    ],
+    "model_first": [
+      1.018900002236478e-05,
+      7.613000025230576e-05
+    ],
+    "states": {
+      "done": 1.0,
+      "denied": 0.0,
+      "error": 0.0,
+      "cancelled": 0.0
+    },
+    "retries": 0.0,
+    "limits": 0.0,
+    "calls_per_request": 1.0,
+    "tokens_per_request": null,
+    "usd_per_request": null,
+    "rps": 96.604975598714
+  }
+}
